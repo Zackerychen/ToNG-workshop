@@ -15,7 +15,7 @@ target_include_directories(fastops
 
 target_link_libraries(fastops
     PRIVATE
-        Eigen::Eigen
+        Eigen3::Eigen
 )
 
 target_compile_features(fastops PRIVATE cxx_std_17)
@@ -35,5 +35,6 @@ target_compile_options(fastops
 
 set_target_properties(fastops PROPERTIES
     OUTPUT_NAME "fastops"
+    SUFFIX ".so"
     LIBRARY_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}"
 )
